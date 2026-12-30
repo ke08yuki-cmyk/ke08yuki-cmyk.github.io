@@ -388,7 +388,7 @@ footer p{margin:6px 0;font-size:14px}
       <p class="also">小さなお知らせ</p>
       <h3>ママ向けMUSE勉強会</h3>
       <p>2027年1月23日（土）14:00〜16:00、クル南森町（南森町駅から徒歩1分）で、AIツール「Muse」の使い方を学ぶ勉強会を開催します。講師は深水愛子先生、主催は徳山由紀・深水愛子（協賛：AiNA＝AIを学ぶコミュニティ）。参加費2,000円、お子さんは無料で子連れ参加もOKです。ご興味があればぜひ。<a href="https://ai-na.co.jp/events/e/257dfe617476" target="_blank" rel="noopener">詳細・申込はこちら</a></p>
-      <p class="mini">同日夜には、AiNA大阪新年会2027（お鍋パーティー）も予定しています。1月23日（土）19:00〜21:00（予定）、心斎橋周辺、大人3,000円前後（当日払い）・子ども無料・飲み物は各自持参です。<a href="https://ai-na.co.jp/events/e/1645a3075c12" target="_blank" rel="noopener">新年会の詳細はこちら</a></p>
+      <p class="mini">同日夜には、AiNA大阪新年会2027も予定しています。1月23日（土）19:00〜21:00（予定）、大阪市周辺（会場は調整中）、参加費3,000円前後（当日・現地払い）です。<a href="https://ai-na.co.jp/events/e/1645a3075c12" target="_blank" rel="noopener">新年会の詳細はこちら</a></p>
     </div>
   </div>
 </section>
@@ -439,16 +439,16 @@ document.getElementById("copyResultBtn").addEventListener("click",function(){
   var color=parts[0].replace("ラッキーカラー：","");
   var item=parts.length>1?parts[1].replace("ラッキーアイテム：",""):"";
   var text="おみくじ、"+lastFortune.name+"でした！\nラッキーカラーは"+color+"、ラッキーアイテムは"+item+"。\n今年いちばん叶えたいこと：";
-  function done(){document.getElementById("resultCopied").classList.add("show");}
+  function done(ok){var m=document.getElementById("resultCopied");m.textContent=ok===false?"コピーできませんでした。結果の画面をスクリーンショットで送ってくださいね":"コピーしました";m.classList.add("show");}
   function fallback(){
     var ta=document.createElement("textarea");
     ta.value=text;ta.style.position="fixed";ta.style.opacity="0";
     document.body.appendChild(ta);ta.focus();ta.select();
-    try{document.execCommand("copy");}catch(e){}
-    document.body.removeChild(ta);done();
+    var ok=false;try{ok=document.execCommand("copy");}catch(e){}
+    document.body.removeChild(ta);done(ok);
   }
   if(navigator.clipboard&&navigator.clipboard.writeText){
-    navigator.clipboard.writeText(text).then(done,fallback);
+    navigator.clipboard.writeText(text).then(function(){done(true);},fallback);
   }else{fallback();}
 });
 </script>

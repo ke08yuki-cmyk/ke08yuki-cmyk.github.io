@@ -262,7 +262,7 @@ footer p{margin:6px 0;font-size:14px}
       <p>お金や暮らしのことで気になることがあれば、個人LINEで気軽に声をかけてくださいね。</p>
       <div class="events-lines">
         <p>1月23日（土）14:00〜16:00 ママ向けMUSE勉強会（クル南森町・子連れOK）<a href="https://ai-na.co.jp/events/e/257dfe617476" target="_blank" rel="noopener">申し込む</a></p>
-        <p>1月23日（土）19:00〜21:00（予定）AiNA大阪新年会2027 お鍋パーティー（心斎橋周辺・子連れOK）<a href="https://ai-na.co.jp/events/e/1645a3075c12" target="_blank" rel="noopener">申し込む</a></p>
+        <p>1月23日（土）19:00〜21:00（予定）AiNA大阪新年会2027（大阪市周辺・会場は調整中）<a href="https://ai-na.co.jp/events/e/1645a3075c12" target="_blank" rel="noopener">申し込む</a></p>
       </div>
     </div>
   </div>
@@ -309,16 +309,16 @@ drawBtn.addEventListener("click",function(){
 document.getElementById("copyResultBtn").addEventListener("click",function(){
   if(!current)return;
   var text="おみくじ、"+current.name+"でした！\nラッキーカラーは"+current.color+"、ラッキーアイテムは"+current.item+"。\n今年いちばん叶えたいこと：";
-  function done(){document.getElementById("copiedMsg").classList.add("show");}
+  function done(ok){var m=document.getElementById("copiedMsg");m.textContent=ok===false?"コピーできませんでした。結果の画面をスクリーンショットで送ってくださいね":"コピーしました";m.classList.add("show");}
   function fallback(){
     var ta=document.createElement("textarea");
     ta.value=text;ta.setAttribute("readonly","");ta.style.position="fixed";ta.style.opacity="0";
     document.body.appendChild(ta);ta.select();
-    try{document.execCommand("copy");}catch(e){}
-    document.body.removeChild(ta);done();
+    var ok=false;try{ok=document.execCommand("copy");}catch(e){}
+    document.body.removeChild(ta);done(ok);
   }
   if(navigator.clipboard&&navigator.clipboard.writeText){
-    navigator.clipboard.writeText(text).then(done,fallback);
+    navigator.clipboard.writeText(text).then(function(){done(true);},fallback);
   }else{fallback();}
 });
 </script>
