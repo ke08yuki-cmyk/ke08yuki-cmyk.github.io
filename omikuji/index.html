@@ -4,85 +4,64 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
+<meta name="description" content="10秒で引ける新年のおみくじです">
+<meta property="og:type" content="website">
+<meta property="og:title" content="2027年の運試し、引いてみてください">
+<meta property="og:description" content="10秒で引ける新年のおみくじです">
+<meta property="og:url" content="https://ke08yuki-cmyk.github.io/omikuji/">
+<meta property="og:image" content="https://ke08yuki-cmyk.github.io/omikuji/ogp.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="2027年の運試し、引いてみてください">
+<meta name="twitter:description" content="10秒で引ける新年のおみくじです">
+<meta name="twitter:image" content="https://ke08yuki-cmyk.github.io/omikuji/ogp.jpg">
 <link rel="icon" href="data:,">
 <title>2027年 運試し おみくじ鑑定レポート｜FPはるちゃん（ゆっけ）</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{
-  --paper:#fff7ea; --paper2:#fbeed3; --ink:#2e2118; --sub:#71563c;
-  --aka:#c24e0a; --aka-d:#9c3f05; --kon:#3d2412; --kin:#b97a1f; --kin-l:#f3d9ae;
-  --card:#fffdf8; --line:#ecd3ac; --chip:#fbe6c8;
-  --shadow:0 10px 30px rgba(120,60,5,.14);
-}
-@media (prefers-color-scheme: dark){
-  :root{ --paper:#1c150f; --paper2:#261b12; --ink:#f5ead6; --sub:#c4ab8a;
-    --aka:#f08a3c; --aka-d:#c24e0a; --kon:#e8c9a8; --kin:#e0a84e; --kin-l:#6b4d1e;
-    --card:#2b2015; --line:#4a3823; --chip:#382a19; --shadow:0 10px 30px rgba(0,0,0,.4); }
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);
-  font-family:"Zen Kaku Gothic New",-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;
-  line-height:1.85;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
-.mincho{font-family:"Shippori Mincho B1","Hiragino Mincho ProN",serif}
-.wrap{max-width:880px;margin:0 auto;padding:0 20px}
-section{padding:56px 0 8px}
+:root{--paper:#fff7ea;--paper2:#fbeed3;--ink:#2e2118;--sub:#71563c;--aka:#c24e0a;--aka-d:#9c3f05;--kon:#3d2412;--kin:#b97a1f;--kin-l:#f3d9ae;--card:#fffdf8;--line:#ecd3ac;--chip:#fbe6c8;--shadow:0 10px 30px rgba(120,60,5,.14)}
+@media (prefers-color-scheme:dark){:root{--paper:#1c150f;--paper2:#261b12;--ink:#f5ead6;--sub:#c4ab8a;--aka:#f08a3c;--aka-d:#c24e0a;--kon:#e8c9a8;--kin:#e0a84e;--kin-l:#6b4d1e;--card:#2b2015;--line:#4a3823;--chip:#382a19;--shadow:0 10px 30px rgba(0,0,0,.4)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Zen Kaku Gothic New",-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;line-height:1.85;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}section{padding:52px 0 8px}
 h2{font-family:"Shippori Mincho B1",serif;font-size:clamp(24px,5vw,32px);margin:0 0 6px;text-align:center;letter-spacing:.06em}
 h2 .en{display:block;font-size:12px;letter-spacing:.35em;color:var(--kin);font-family:"Zen Kaku Gothic New",sans-serif;font-weight:700;margin-bottom:8px}
 .lead{text-align:center;color:var(--sub);margin:0 auto 28px;max-width:620px}
-.divider{display:flex;align-items:center;gap:14px;justify-content:center;margin:18px auto 0;max-width:340px}
-.divider::before,.divider::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,var(--kin))}
-.divider::after{background:linear-gradient(90deg,var(--kin),transparent)}
-.divider span{color:var(--aka);font-size:15px}
-
-/* hero */
 .hero{background:var(--kon);color:#f6ecd2;overflow:hidden}
-@media (prefers-color-scheme: dark){.hero{background:#241407}}
+@media (prefers-color-scheme:dark){.hero{background:#241407}}
 .hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:8px;align-items:center;max-width:980px;margin:0 auto;padding:44px 20px 0}
-.hero-copy{padding-bottom:44px}
-.hero .kicker{letter-spacing:.5em;font-size:13px;color:var(--kin-l);margin:0 0 14px;font-weight:700}
+.hero-copy{padding-bottom:44px}.hero .kicker{letter-spacing:.5em;font-size:13px;color:var(--kin-l);margin:0 0 14px;font-weight:700}
 .hero h1{font-family:"Shippori Mincho B1",serif;font-size:clamp(32px,5.4vw,50px);line-height:1.3;margin:0 0 16px;font-weight:800}
-.hero h1 em{font-style:normal;color:#f0b429}
-.hero h1 .nowrap{white-space:nowrap}
+.hero h1 em{font-style:normal;color:#f0b429}.hero h1 .nowrap{white-space:nowrap}
 .hero p{margin:0 0 22px;color:#e6dcc0;max-width:30em}
-.hero .by{display:inline-block;border:1px solid var(--kin);border-radius:999px;padding:6px 18px;font-size:14px;color:var(--kin-l);margin-bottom:26px}
-.hero-img{align-self:end;line-height:0}
-.hero-img img{width:100%;height:auto;display:block;border-radius:18px 18px 0 0;mask-image:linear-gradient(to bottom,black 88%,transparent)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:12px 30px;border-radius:999px;border:0;cursor:pointer;
-  font:inherit;font-weight:700;font-size:16px;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.hero .by{display:inline-block;border:1px solid var(--kin);border-radius:999px;padding:6px 18px;font-size:14px;color:var(--kin-l);margin-bottom:14px}
+.free-badge{display:inline-block;background:#f07d1e;color:#3d2412;font-weight:700;border-radius:999px;padding:6px 18px;font-size:15px;margin-bottom:22px}
+.hero-img{align-self:end;line-height:0}.hero-img img{width:100%;height:auto;display:block;border-radius:18px 18px 0 0;mask-image:linear-gradient(to bottom,black 88%,transparent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:12px 30px;border-radius:999px;border:0;cursor:pointer;font:inherit;font-weight:700;font-size:16px;text-decoration:none;transition:transform .15s}
 .btn-aka{background:linear-gradient(180deg,#c8540a,var(--aka-d));color:#fff;box-shadow:0 6px 18px rgba(194,78,10,.35)}
 .btn-aka:hover{transform:translateY(-2px)}
-.btn-ghost{background:transparent;color:var(--ink);border:1.5px solid var(--kin)}
-.hero .btn-ghost{color:#f6ecd2}
+.btn-ghost{background:transparent;color:var(--ink);border:1.5px solid var(--kin)}.hero .btn-ghost{color:#f6ecd2}
 .hero-cta{display:flex;gap:12px;flex-wrap:wrap}
-
-/* greeting */
 .greet{max-width:680px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:34px 34px 28px;box-shadow:var(--shadow);position:relative}
-.greet::before{content:"謹賀新年";position:absolute;top:-14px;left:28px;background:var(--aka);color:#fff;font-family:"Shippori Mincho B1",serif;
-  padding:2px 16px;border-radius:4px;letter-spacing:.3em;font-size:14px}
-.greet p{margin:0 0 14px}
-.greet .sign{text-align:right;margin:18px 0 0;font-family:"Shippori Mincho B1",serif;font-size:18px}
+.greet::before{content:"謹賀新年";position:absolute;top:-14px;left:28px;background:var(--aka);color:#fff;font-family:"Shippori Mincho B1",serif;padding:2px 16px;border-radius:4px;letter-spacing:.3em;font-size:14px}
+.greet p{margin:0 0 14px}.greet .sign{text-align:right;margin:18px 0 0;font-family:"Shippori Mincho B1",serif;font-size:18px}
 .greet .sign small{display:block;font-family:"Zen Kaku Gothic New",sans-serif;font-size:13px;color:var(--sub)}
-
-/* trial */
-.trial{text-align:center}
-.box-stage{width:150px;height:170px;margin:6px auto 4px;position:relative}
-.omikuji-box{position:absolute;inset:auto 0 0 0;height:118px;background:linear-gradient(180deg,#d9a45b,#b57f36);
-  clip-path:polygon(12% 0,88% 0,100% 100%,0 100%);border-radius:6px;display:flex;align-items:center;justify-content:center}
+.trial{text-align:center}.box-stage{width:150px;height:170px;margin:6px auto 4px;position:relative}
+.omikuji-box{position:absolute;inset:auto 0 0 0;height:118px;background:linear-gradient(180deg,#d9a45b,#b57f36);clip-path:polygon(12% 0,88% 0,100% 100%,0 100%);display:flex;align-items:center;justify-content:center}
 .omikuji-box span{font-family:"Shippori Mincho B1",serif;font-size:34px;color:#5b3c12;font-weight:800;writing-mode:vertical-rl;letter-spacing:.2em;margin-top:14px}
 .sticks{position:absolute;left:50%;bottom:104px;transform:translateX(-50%);display:flex;gap:5px}
 .sticks i{width:7px;height:58px;background:linear-gradient(180deg,#f3e2bd,#e0c48d);border-radius:3px;display:block;transform-origin:bottom}
-.sticks i:nth-child(1){transform:rotate(-13deg)} .sticks i:nth-child(2){transform:rotate(-6deg);height:66px}
+.sticks i:nth-child(1){transform:rotate(-13deg)}.sticks i:nth-child(2){transform:rotate(-6deg);height:66px}
 .sticks i:nth-child(3){height:70px;background:linear-gradient(180deg,#f07d1e 0 26%,#f3e2bd 26%)}
-.sticks i:nth-child(4){transform:rotate(6deg);height:64px} .sticks i:nth-child(5){transform:rotate(13deg)}
+.sticks i:nth-child(4){transform:rotate(6deg);height:64px}.sticks i:nth-child(5){transform:rotate(13deg)}
 .shaking{animation:shake .55s ease-in-out}
 @keyframes shake{0%,100%{transform:rotate(0)}20%{transform:rotate(-7deg) translateY(-4px)}40%{transform:rotate(6deg)}60%{transform:rotate(-5deg) translateY(-3px)}80%{transform:rotate(4deg)}}
-@media (prefers-reduced-motion: reduce){.shaking{animation:none} html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){.shaking{animation:none}html{scroll-behavior:auto}}
 .result{max-width:560px;margin:26px auto 0;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:30px 28px;box-shadow:var(--shadow);display:none;text-align:center}
-.result.show{display:block;animation:pop .45s ease}
-@keyframes pop{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.result.show{display:block;animation:pop .45s ease}@keyframes pop{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 .result .no{font-size:13px;letter-spacing:.3em;color:var(--sub)}
 .result .fortune{font-family:"Shippori Mincho B1",serif;font-size:58px;font-weight:800;color:var(--aka);line-height:1.25;margin:2px 0}
 .result .msg{margin:6px 0 18px}
@@ -90,59 +69,21 @@ h2 .en{display:block;font-size:12px;letter-spacing:.35em;color:var(--kin);font-f
 .stars div{background:var(--chip);border-radius:12px;padding:8px 4px;font-size:13px}
 .stars b{display:block;color:var(--kin);letter-spacing:.15em;font-size:15px}
 .result .lucky{font-size:14px;color:var(--sub);margin:0}
+.result-actions{margin-top:22px;padding-top:22px;border-top:1px solid var(--line)}
+.result-actions .btn{width:100%;max-width:380px}
+.copy-note{margin:14px auto 0;color:var(--sub);font-size:15px}
+.copied{color:var(--aka);font-weight:700;display:none;margin:8px 0 0}.copied.show{display:block}
+.btn-small{min-height:44px;padding:8px 24px;font-size:14px;margin-top:16px}
 .trial-note{color:var(--sub);font-size:14px;margin-top:18px}
-
-/* contents */
 .contents{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
 .item{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px 22px;box-shadow:var(--shadow)}
 .item .num{font-family:"Shippori Mincho B1",serif;color:var(--kin);font-size:15px;letter-spacing:.2em}
 .item h3{font-family:"Shippori Mincho B1",serif;margin:4px 0 8px;font-size:20px}
 .item p{margin:0;color:var(--sub);font-size:15px}
-.item .tag{display:inline-block;background:var(--chip);color:var(--aka);font-weight:700;font-size:13px;border-radius:999px;padding:2px 12px;margin-bottom:10px}
-.types-note{max-width:680px;margin:24px auto 0;color:var(--sub);font-size:14px;text-align:center}
-.money-lead{max-width:720px}
-.subhead{font-family:"Shippori Mincho B1",serif;font-size:clamp(20px,4vw,25px);text-align:center;margin:42px 0 8px;letter-spacing:.04em}
-.section-intro{max-width:700px;margin:0 auto 22px;text-align:center;color:var(--sub)}
-.foundation{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:28px 26px 24px}
-.foundation h3{font-family:"Shippori Mincho B1",serif;text-align:center;margin:0 0 22px;font-size:21px}
-.foundation-flow{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.foundation-step{position:relative;padding-top:4px}
-.foundation-step:not(:last-child)::after{content:"→";position:absolute;right:-15px;top:2px;color:var(--kin);font-weight:700}
-.foundation-step b{display:block;color:var(--aka);font-family:"Shippori Mincho B1",serif;font-size:14px;letter-spacing:.12em;margin-bottom:5px}
-.foundation-step p{margin:0;font-size:15px;line-height:1.7}
-.foundation .conclusion{margin:24px 0 0;padding-top:18px;border-top:1px solid var(--line);text-align:center}
-.foundation .conclusion strong{color:var(--aka)}
-.place-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:24px}
-.place{padding:24px 22px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
-.place h3{font-family:"Shippori Mincho B1",serif;margin:0 0 4px;font-size:21px}
-.place .role{color:var(--aka);font-weight:700;margin:0 0 10px}
-.place p{margin:0;color:var(--sub);font-size:15px}
-.overlap{margin-top:24px;background:var(--paper2);border:1px solid var(--line);border-radius:16px;padding:24px 26px}
-.overlap h3{font-family:"Shippori Mincho B1",serif;margin:0 0 8px;font-size:20px;color:var(--aka)}
-.overlap p{margin:0}
-.item p+p{margin-top:10px}
-.report-flow{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin:24px 0 0;padding:0}
-.report-flow li{border-top:3px solid var(--kin);padding-top:14px}
-.report-flow b{display:block;font-family:"Shippori Mincho B1",serif;color:var(--aka);margin-bottom:5px}
-.report-flow span{color:var(--sub);font-size:14px;line-height:1.7;display:block}
-.sample ul{margin:8px 0 0;padding-left:1.25em;font-size:15px}
-.sample li+li{margin-top:7px}
-
-/* events */
-.events{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;max-width:820px;margin:0 auto}
-.event{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 24px;box-shadow:var(--shadow);display:flex;flex-direction:column}
-.event .when{display:inline-block;align-self:flex-start;background:var(--aka);color:#fff;font-weight:700;font-size:13px;border-radius:999px;padding:3px 14px;margin-bottom:12px}
-.event h3{font-family:"Shippori Mincho B1",serif;margin:0 0 12px;font-size:21px;line-height:1.5}
-.event dl{margin:0 0 18px;font-size:15px}
-.event dt{font-weight:700;color:var(--aka);float:left;clear:left;width:4.5em}
-.event dd{margin:0 0 6px 4.5em}
-.event .btn{margin-top:auto;align-self:flex-start}
-.free-badge{display:inline-block;background:#f07d1e;color:#3d2412;font-weight:700;border-radius:999px;padding:6px 18px;font-size:15px;margin-bottom:26px}
-
-/* sample */
+.money-short{max-width:680px;margin:26px auto 0;background:var(--paper2);border:1px solid var(--line);border-radius:16px;padding:22px 26px;text-align:center}
+.money-short p{margin:0}.money-short strong{color:var(--aka)}
 .sample{max-width:640px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:6px;box-shadow:var(--shadow);padding:36px 34px;position:relative}
-.sample::before{content:"見 本";position:absolute;top:18px;right:18px;border:2px solid var(--aka);color:var(--aka);border-radius:6px;
-  padding:1px 10px;font-family:"Shippori Mincho B1",serif;letter-spacing:.4em;transform:rotate(4deg);font-size:14px}
+.sample::before{content:"見 本";position:absolute;top:18px;right:18px;border:2px solid var(--aka);color:var(--aka);border-radius:6px;padding:1px 10px;font-family:"Shippori Mincho B1",serif;letter-spacing:.4em;transform:rotate(4deg);font-size:14px}
 .sample h3{font-family:"Shippori Mincho B1",serif;text-align:center;margin:0 0 4px;font-size:22px}
 .sample .who{text-align:center;color:var(--sub);font-size:14px;margin:0 0 22px}
 .sample .big{font-family:"Shippori Mincho B1",serif;text-align:center;font-size:44px;color:var(--aka);font-weight:800;margin:0}
@@ -150,103 +91,39 @@ h2 .en{display:block;font-size:12px;letter-spacing:.35em;color:var(--kin);font-f
 .sample p{margin:0;font-size:15px}
 .months{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:10px}
 .months div{background:var(--chip);border-radius:8px;text-align:center;padding:6px 2px;font-size:13px}
-.months b{display:block;color:var(--kin)}
-.sample .fine{color:var(--sub);font-size:13px;margin-top:22px}
-
-/* overview */
-.overview{max-width:640px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);overflow:hidden}
-.overview table{width:100%;border-collapse:collapse;table-layout:fixed}
-.overview td{overflow-wrap:anywhere}
-.overview th,.overview td{padding:16px 22px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
-.overview tr:last-child th,.overview tr:last-child td{border-bottom:0}
-.overview th{width:9.5em;font-family:"Shippori Mincho B1",serif;font-weight:700;overflow-wrap:anywhere}
-.soon{color:var(--aka);font-weight:700}
-.overview .note{padding:16px 22px;background:var(--paper2);font-size:14px;color:var(--sub);margin:0}
-
-/* form */
-form{max-width:640px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:32px 30px}
-.field{margin-bottom:22px}
-label.lab{display:block;font-weight:700;margin-bottom:8px}
-.req{color:var(--aka);font-size:13px;margin-left:6px}
-.opt{color:var(--sub);font-size:13px;font-weight:400;margin-left:6px}
-.help{color:var(--sub);font-size:13.5px;line-height:1.7;margin:6px 0 0}
-.money-details{margin-top:36px;background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:6px 26px 10px}
-.money-details summary{cursor:pointer;font-family:"Shippori Mincho B1",serif;font-size:19px;font-weight:700;color:var(--aka);padding:18px 0;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px}
-.money-details summary::-webkit-details-marker{display:none}
-.money-details summary::after{content:"＋";font-size:22px;line-height:1;color:var(--kin);flex:none}
-.money-details[open] summary::after{content:"−"}
-.money-details .subhead:first-of-type{margin-top:14px}
-.vision-cta{margin-top:26px}
-input[type=text],input[type=email],input[type=date],textarea{width:100%;font:inherit;color:var(--ink);background:var(--paper);
-  border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;min-height:52px}
-textarea{min-height:110px;resize:vertical}
-input:focus,textarea:focus{outline:2px solid var(--kin);outline-offset:1px}
-.chips{display:flex;flex-wrap:wrap;gap:10px}
-.chips label{display:inline-flex;align-items:center;gap:7px;background:var(--chip);border:1.5px solid transparent;border-radius:999px;
-  padding:9px 16px;cursor:pointer;font-size:15px;min-height:44px}
-.chips input{width:18px;height:18px;accent-color:var(--aka)}
-.chips label:has(input:checked){border-color:var(--aka);background:var(--card);font-weight:700}
-.err{color:var(--aka);font-weight:700;display:none;margin:0 0 16px}
-.err.show{display:block}
-.output{display:none;margin-top:26px}
-.output.show{display:block}
-.output textarea{min-height:220px;font-size:15px}
-.copy-row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:14px}
-.copied{color:var(--aka);font-weight:700;display:none}
-.copied.show{display:inline}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;max-width:760px;margin:0 auto 30px;text-align:center}
-.steps div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 14px}
-.steps b{display:block;font-family:"Shippori Mincho B1",serif;color:var(--aka);font-size:15px;letter-spacing:.15em;margin-bottom:4px}
-.steps p{margin:0;font-size:14px;color:var(--sub)}
-.gform-cta{max-width:640px;margin:0 auto 22px;background:var(--card);border:2px solid var(--aka);border-radius:18px;box-shadow:var(--shadow);padding:30px 28px;text-align:center}
-.gform-cta .gform-badge{display:inline-block;background:var(--chip);color:var(--aka);font-weight:700;font-size:13px;border-radius:999px;padding:3px 14px;margin-bottom:12px}
+.months b{display:block;color:var(--kin)}.sample .fine{color:var(--sub);font-size:13px;margin-top:22px}
+.gform-cta{max-width:640px;margin:0 auto;background:var(--card);border:2px solid var(--aka);border-radius:18px;box-shadow:var(--shadow);padding:30px 28px;text-align:center}
+.gform-badge{display:inline-block;background:var(--chip);color:var(--aka);font-weight:700;font-size:13px;border-radius:999px;padding:3px 14px;margin-bottom:12px}
 .gform-cta h3{font-family:"Shippori Mincho B1",serif;margin:0 0 8px;font-size:23px;line-height:1.5}
 .gform-cta p{margin:0 auto 20px;color:var(--sub);font-size:15px;max-width:34em}
 .gform-cta .btn{width:100%;max-width:420px;font-size:18px;min-height:60px}
 .gform-cta .gform-note{margin:14px auto 0;font-size:13.5px}
-.alt-apply{max-width:640px;margin:8px auto 0}
-.alt-apply>summary{cursor:pointer;text-align:center;color:var(--sub);font-size:14px;padding:12px;list-style:none}
-.alt-apply>summary::-webkit-details-marker{display:none}
-.alt-apply>summary::after{content:" ▾";color:var(--kin)}
-.alt-apply[open]>summary::after{content:" ▴"}
-.alt-apply .steps{margin-top:14px}
-/* vision */
-.vision{background:var(--kon);color:#f6ecd2;margin-top:64px;padding:64px 0 56px}
-@media (prefers-color-scheme: dark){.vision{background:#241407}}
-.vision h2{color:#f6ecd2;text-align:left}
-.vision h2 .en{color:#f0b429}
-.vision .axis{font-family:"Shippori Mincho B1",serif;font-size:clamp(26px,5.2vw,40px);line-height:1.55;font-weight:800;margin:18px 0 14px;max-width:18em}
-.vision .axis em{font-style:normal;color:#f0b429}
-.vision .axis-sub{color:#e6dcc0;max-width:42em;margin:0 0 38px}
-.vision-rows{border-top:1px solid rgba(243,217,174,.35)}
-.vision-row{display:grid;grid-template-columns:150px 1fr;gap:24px;padding:26px 0;border-bottom:1px solid rgba(243,217,174,.35)}
-.vision-row .vlabel{font-family:"Shippori Mincho B1",serif;color:#f0b429;font-size:15px;letter-spacing:.14em;padding-top:4px}
-.vision-row h3{font-family:"Shippori Mincho B1",serif;margin:0 0 8px;font-size:clamp(20px,3.6vw,25px);line-height:1.5;color:#fff8e8}
-.vision-row p{margin:0;color:#e6dcc0}
-.vision-close{margin:34px 0 0;font-size:17px;color:#fff8e8}
-.vision-close strong{color:#f0b429}
-@media (max-width:680px){.vision-row{grid-template-columns:1fr;gap:6px;padding:22px 0}.vision{padding:48px 0 44px}}
-footer{margin-top:70px;background:var(--kon);color:#e6dcc0;text-align:center;padding:40px 20px calc(40px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
-@media (prefers-color-scheme: dark){footer{background:#241407}}
-footer .mincho{font-size:20px;color:#f6ecd2}
+.overview{max-width:640px;margin:22px auto 0;background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);overflow:hidden}
+.overview table{width:100%;border-collapse:collapse;table-layout:fixed}
+.overview th,.overview td{padding:14px 22px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}
+.overview tr:last-child th,.overview tr:last-child td{border-bottom:0}
+.overview th{width:9.5em;font-family:"Shippori Mincho B1",serif;font-weight:700}
+.form-fallback{text-align:center;color:var(--sub);margin:22px auto 0;font-size:15px}
+.about{background:var(--kon);color:#f6ecd2;margin-top:64px;padding:56px 0 48px}
+@media (prefers-color-scheme:dark){.about{background:#241407}}
+.about h2{color:#f6ecd2}.about h2 .en{color:#f0b429}
+.about-body{max-width:640px;margin:0 auto;text-align:center}
+.about .axis{font-family:"Shippori Mincho B1",serif;font-size:clamp(24px,5vw,34px);line-height:1.55;font-weight:800;margin:14px 0}
+.about .axis em{font-style:normal;color:#f0b429}
+.about p{color:#e6dcc0;margin:0 0 14px}
+.events-lines{border-top:1px solid rgba(243,217,174,.35);margin-top:30px;padding-top:22px}
+.events-lines p{margin:0 0 6px;font-size:15px}
+.events-lines a{color:#f0b429;font-weight:700}
+footer{background:var(--kon);color:#e6dcc0;text-align:center;padding:36px 20px calc(36px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));border-top:1px solid rgba(243,217,174,.25)}
+@media (prefers-color-scheme:dark){footer{background:#241407}}
+footer .mincho{font-family:"Shippori Mincho B1",serif;font-size:20px;color:#f6ecd2}
 footer p{margin:6px 0;font-size:14px}
 @media (max-width:680px){
-  .hero-inner{grid-template-columns:1fr;padding-top:36px}
-  .hero-copy{padding-bottom:8px;text-align:center}
-  .hero p{margin-inline:auto}.hero-cta{justify-content:center}
-  .hero-img{max-width:420px;margin:0 auto;width:100%}
-  .greet,.sample,form{padding:28px 20px}
-  .overview th{width:8em;padding:14px 12px}
-  .overview td{padding:14px 14px}
-  .months{grid-template-columns:repeat(3,1fr)}
-  .foundation{padding:26px 20px 22px}
-  .foundation-flow{grid-template-columns:1fr;gap:16px}
-  .foundation-step:not(:last-child)::after{content:"↓";right:auto;left:2px;top:auto;bottom:-18px}
-  .place-grid{grid-template-columns:1fr}
-  .place{padding:20px}
-  .overlap{padding:22px 20px}
-  .money-details{padding:4px 18px 8px}
-  .report-flow{grid-template-columns:1fr;gap:14px}
+ .hero-inner{grid-template-columns:1fr;padding-top:36px}.hero-copy{padding-bottom:8px;text-align:center}
+ .hero p{margin-inline:auto}.hero-cta{justify-content:center}
+ .hero-img{max-width:420px;margin:0 auto;width:100%}
+ .greet,.sample{padding:28px 20px}.months{grid-template-columns:repeat(3,1fr)}
+ .overview th{width:8em;padding:14px 12px}.overview td{padding:14px 14px}
 }
 </style>
 </head>
@@ -259,7 +136,7 @@ footer p{margin:6px 0;font-size:14px}
       <h1>2027年 運試し<br><span class="nowrap"><em>おみくじ鑑定</em>レポート</span></h1>
       <span class="by">FPはるちゃん（ゆっけ）</span><br>
       <span class="free-badge">先着5名・無料モニター</span>
-      <p>新しい一年のはじまりに、あなただけのおみくじと、2027年の運気の流れをまとめた鑑定レポート（PDF）をお届けします。FPらしく、「何のために、いつまでに、いくら必要か」という目的・目標に合わせた、お金の手段選びのアドバイス付きです。</p>
+      <p>新しい一年のはじまりに、あなただけのおみくじと、2027年の運気の流れをまとめた鑑定レポート（PDF）をお届けします。</p>
       <div class="hero-cta">
         <a class="btn btn-aka" href="#trial">まずは試し引き</a>
         <a class="btn btn-ghost" href="#apply">レポートを申し込む</a>
@@ -274,8 +151,7 @@ footer p{margin:6px 0;font-size:14px}
     <div class="greet">
       <p>あけましておめでとうございます。FPはるちゃん（ゆっけ）です。</p>
       <p>新年のおみくじ、今年は「引いて終わり」ではなく、一年を通して見返せるレポートにしてみませんか。あなたの生年月日と、今年叶えたいことをもとに、2027年の全体運から月ごとの運気、開運アクションまでをPDFのレポートにまとめます。</p>
-      <p>あわせてFPらしく、「何のために、いつまでに、いくら」という目的・目標を一緒に整理して、その目的に合った手段（預金・NISA・iDeCo・保険など）のご提案もお入れします。今のお金の置き場所が目的に合っているかの点検もあわせてどうぞ。「お金がないことを理由に、人生の選択肢を諦めなくて済むように」——そんな思いで、一年の見通しづくりをお手伝いします。</p>
-      <p>占いは「当たる・当たらない」よりも、一年の過ごし方を考えるきっかけにしてもらえたらうれしいです。お金や仕事の計画を立てる前の、ちょっと楽しい棚卸しに使ってくださいね。</p>
+      <p>占いは、一年の過ごし方を考えるきっかけにしてもらえたらうれしいです。まずは下の試し引きから、気軽にどうぞ。</p>
       <p class="sign">FPはるちゃん（ゆっけ）<small>ファイナンシャルプランナー</small></p>
     </div>
   </div>
@@ -296,6 +172,12 @@ footer p{margin:6px 0;font-size:14px}
       <p class="msg" id="rMsg"></p>
       <div class="stars" id="rStars"></div>
       <p class="lucky" id="rLucky"></p>
+      <div class="result-actions">
+        <button class="btn btn-aka" id="copyResultBtn" type="button">結果をコピーする</button>
+        <p class="copied" id="copiedMsg">コピーしました</p>
+        <p class="copy-note">このページが届いたLINEに、貼り付けて送ってくださいね</p>
+        <a class="btn btn-ghost btn-small" href="#apply">鑑定レポートを申し込む</a>
+      </div>
     </div>
     <p class="trial-note">試し引きはお楽しみ用です。<strong>試し引きの結果は本鑑定に引き継がれません。</strong>本鑑定は、生年月日などをもとに改めて作成し、レポートでじっくりお届けします。</p>
   </div>
@@ -310,81 +192,12 @@ footer p{margin:6px 0;font-size:14px}
       <div class="item"><span class="num">其の二</span><h3>2027年の全体運</h3><p>今年はどんな一年になりそうか。流れのテーマと、大事にしたい過ごし方をまとめます。</p></div>
       <div class="item"><span class="num">其の三</span><h3>12か月の運気カレンダー</h3><p>月ごとに運気の波をチェック。動く月、休む月、整える月。予定を立てる目安にどうぞ。</p></div>
       <div class="item"><span class="num">其の四</span><h3>分野別の運勢</h3><p>仕事運・金運・恋愛運・人間関係・健康運。気になるテーマを中心に読み解きます。</p></div>
-      <div class="item"><span class="num">其の五</span><h3>開運アクション</h3><p>今年のあなたに合った、無理なくできる開運のひと工夫。お金まわりの整え方もあわせて。</p></div>
-      <div class="item"><span class="num">其の六</span><h3>目的に合った、お金の手段選び</h3><p>FPはるちゃんならではの特典。「何のために、いつまでに、いくら」という目的・目標を整理して、あなたに合った手段をご提案します。今の置き場所が目的に合っているか、中身の重なりや偏りも点検します。</p></div>
+      <div class="item"><span class="num">其の五</span><h3>開運アクション</h3><p>今年のあなたに合った、無理なくできる開運のひと工夫をお伝えします。</p></div>
+      <div class="item"><span class="num">其の六</span><h3>お金の目的の整理</h3><p>FPらしく、お金のことも少しだけ。「何のために・いつまでに・いくら」を一緒に整理します。</p></div>
     </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <h2><span class="en">MONEY</span>目的が先、手段はあと</h2>
-    <p class="lead money-lead">お金の相談で最初に決めるのは、商品ではありません。「何のために、いつまでに、いくら必要か」という目的・目標です。そこが決まってはじめて、預金・NISA・iDeCo・保険のどれが合うかが見えてきます。性格タイプは、値動きがあったときに無理なく続けられる形を決めるために使います。</p>
-
-    <div class="foundation">
-      <h3>まず決めるのは「目的・時期・金額」</h3>
-      <div class="foundation-flow">
-        <div class="foundation-step"><b>STEP 1</b><p>何のためのお金？（教育費・老後・万一の備えなど）</p></div>
-        <div class="foundation-step"><b>STEP 2</b><p>いつまでに、いくら必要？</p></div>
-        <div class="foundation-step"><b>STEP 3</b><p>今の置き場所は、その目的に合っている？</p></div>
-        <div class="foundation-step"><b>STEP 4</b><p>目的に合った手段と、続けられる形をご提案</p></div>
-      </div>
-      <p class="conclusion"><strong>同じ商品でも、合うかどうかは目的次第。</strong>使う時期が近いお金と、20年先のお金と、万一の備えでは、選ぶ手段が変わります。</p>
+    <div class="money-short">
+      <p>お金のことは、商品選びの前に、<strong>「何のために・いつまでに・いくら」を一緒に整理します。</strong>今の備えがその目的に合っているかも、あわせて見ていきます。</p>
     </div>
-
-    <h3 class="subhead">レポートでは、こんな順番で整理します</h3>
-    <ol class="report-flow">
-      <li><b>1. 目的・目標の整理</b><span>何のために、いつまでに、いくら必要か</span></li>
-      <li><b>2. 今の置き場所の点検</b><span>預金・NISA・iDeCo・保険が目的に合っているか、重なりや偏りはないか</span></li>
-      <li><b>3. 合った手段のご提案</b><span>目的と時期に合う手段と、全体の配分の考え方</span></li>
-      <li><b>4. 性格に合う続け方</b><span>自動化、見る頻度、下落時のルール</span></li>
-      <li><b>5. 決定は面談で</b><span>具体的な商品や金額は、正式資料を見ながら一緒に確認</span></li>
-    </ol>
-
-    <details class="money-details">
-      <summary>くわしく見る（目的別の手段の選び方・性格タイプ別の続け方）</summary>
-
-    <h3 class="subhead">目的によって、合う手段が違います</h3>
-    <p class="section-intro">使う時期が近いのか、遠いのか。増やしたいのか、万一に備えたいのか。目的が変われば、取り出せる時期・税制・費用・保障のどれを優先するかも変わります。</p>
-    <div class="place-grid">
-      <div class="place">
-        <h3>預金・現金</h3>
-        <p class="role">近い時期・生活防衛のお金</p>
-        <p>数年以内に使う予定のお金や、急な出費に備える生活防衛資金の置き場所です。増やすことより、必要なときに確実に使えることが大事な目的に合います。</p>
-      </div>
-      <div class="place">
-        <h3>NISA</h3>
-        <p class="role">中期の目標に、自由に取り出せる積立先</p>
-        <p>教育費や数年先の目標など、中期の目的にも使いやすい置き場所です。ただし投資部分は値動きします。使う時期が近いお金は、現金・預金とのバランスも含めて考えます。</p>
-      </div>
-      <div class="place">
-        <h3>iDeCo</h3>
-        <p class="role">老後という遠い目的専用の積立先</p>
-        <p>税制メリットがある一方、原則60歳まで引き出せません。使うまでの期間が長い分、値動きとどう付き合い、どの置き場所で全体のバランスを取るかが大切です。</p>
-      </div>
-      <div class="place">
-        <h3>変額保険</h3>
-        <p class="role">万一の備え＋積立の保険</p>
-        <p>運用成果によって保険金や解約返戻金が変わります。保険関係費用がかかり、早期解約では不利になる場合もあります。NISAと似た投資先でも、費用・税制・保障・解約条件は別物です。</p>
-      </div>
-    </div>
-
-    <div class="overlap">
-      <h3>全部合わせて、1つのポートフォリオとして見る</h3>
-      <p>たとえばNISA・iDeCo・変額保険のすべてが米国株中心なら、置き場所は3つでも、中身は米国株への1つの偏りになっています。逆に、NISAとiDeCoで株式を多く持っている人なら、変額保険側に債券を含むバランス型を取り入れて全体をなだらかにできる場合もあります。レポートでは、こうした中身の重なり・偏りをチェックします。</p>
-    </div>
-
-    <h3 class="subhead">性格タイプは「続け方」を決めるために</h3>
-    <p class="section-intro">自動化するか、どれくらいの頻度で見るか、下がったときにどうするか。商品選びの前に、続けられるルールを決めます。どのタイプも長所です。合った続け方を選ぶための目安として見てください。</p>
-    <div class="contents">
-      <div class="item"><span class="tag">コツコツ型</span><h3>自動積立＋定期見直し</h3><p>決めたことを淡々と続けられるタイプ。積立は自動化し、値動きを毎日追わずに、年1〜2回、目的と全体配分を確認する形が合います。</p><p>増額するときも、家計と現金の割合を確認してから決めると安心です。</p></div>
-      <div class="item"><span class="tag">勢い・ご褒美型</span><h3>目的を見える化する</h3><p>目標があると燃えるタイプ。「教育費」「旅行」など目的別に見える形にすると、続ける理由がはっきりします。</p><p>勢いで売買しないよう、見る頻度と、配分を変える条件を先に決めておくのがポイントです。</p></div>
-      <div class="item"><span class="tag">慎重・安心重視型</span><h3>債券と現金で、安心の作り方を考える</h3><p>債券を含むバランス型は、値動きをなだらかにする方向として考えられます。ただし債券も、金利が上がれば下がることがあります。</p><p>変額保険の中で債券を多めにすると、保険関係費用を引いた後の伸びが小さくなり、元本割れが長引く場合もあります。安心は、全体で現金・預金の割合を高めに置き、投資部分は目的と期間に合った配分にすることで作る方が、続けやすい場合があります。</p></div>
-      <div class="item"><span class="tag">おまかせ仕組み型</span><h3>考えなくていい仕組み化</h3><p>忙しくてつい後回しになりがちなタイプは、意志に頼らず仕組みに任せるのが正解。積立を自動化し、確認する日を年に数回だけ固定します。</p><p>置き場所を増やしすぎず、全体を1枚で見られる形にすると、下がったときも慌てずに済みます。</p></div>
-    </div>
-
-    <p class="types-note">※ここでお伝えするのは、一般的なお金の置き場所と配分の考え方です。特定の金融商品の推奨や、利回りの保証・断定ではありません。投資や変額保険には元本割れの可能性があります。税制や制度の条件は加入状況などによって異なるため、具体的な判断は正式資料と現在の契約内容を確認して行ってください。</p>
-    </details>
   </div>
 </section>
 
@@ -410,33 +223,9 @@ footer p{margin:6px 0;font-size:14px}
       <p>仕事運は春に新しい挑戦が吉。金運は目的を決めた積立が味方に。人間関係は、久しぶりの連絡から良いご縁が広がりそうです。</p>
       <h4>開運アクション</h4>
       <p>春に「今年やりたいことリスト」を書き出して、金額まで決めてみましょう。お金の見通しが立つと、運気の波にも乗りやすくなります。</p>
-      <h4>目的に合った、お金の手段選び</h4>
-      <p>はるこさんの目的は「子どもの教育費を、10年後までに300万円」と「老後の備え」。目的ごとに、合う手段を分けて考えます。</p>
-      <ul>
-        <li><strong>目的の整理：</strong>教育費は使う時期が決まっているので、取り出しやすさと確実さを優先。老後は期間が長いので、税制メリットのある手段も候補になります。</li>
-        <li><strong>今の置き場所の点検：</strong>NISA・iDeCo・変額保険・預金にどれくらい置いているかを確認し、目的に合っているか、米国株など同じ中身に偏っていないかを見ます。</li>
-        <li><strong>続け方：</strong>はるこさんは「慎重・安心重視型」。値動きを毎日見ず、確認する日と、下がったときにどうするかを先に決めます。</li>
-        <li><strong>次の一歩：</strong>具体的な商品や金額の変更は、正式資料と現在の契約内容を確認しながら面談で決めます。</li>
-      </ul>
+      <h4>お金の目的の整理</h4>
+      <p>はるこさんの目的は「子どもの教育費を、10年後までに300万円」と「老後の備え」。何のために・いつまでに・いくらかを整理して、今の備えが目的に合っているかを見ていきます。</p>
       <p class="fine">※見本のため、実際のレポートとは内容・分量が異なります。</p>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <h2><span class="en">GUIDE</span>申込概要</h2>
-    <p class="lead">申込は2027年1月15日（金）まで。レポートは申込から7日以内に、PDFを個人LINEでお送りします。</p>
-    <div class="overview">
-      <table>
-        <tr><th>料金</th><td><strong>先着5名・無料モニター</strong></td></tr>
-        <tr><th>申込期限</th><td><strong>2027年1月15日（金）まで</strong></td></tr>
-        <tr><th>お渡し時期</th><td>申込から7日以内に、個人LINEでお送りします</td></tr>
-        <tr><th>形式</th><td>PDF</td></tr>
-        <tr><th>申込方法</th><td><a href="https://docs.google.com/forms/d/e/1FAIpQLSelsRvWzdou-dYH9jLpJjOg63afzGUtxUDS4afl-DGDTYhNhA/viewform" target="_blank" rel="noopener">申込フォーム（Googleフォーム）</a>に回答して申込完了です</td></tr>
-        <tr><th>無料モニターについて</th><td>レポートをお読みになった感想を、任意でお願いする場合があります（無理のない範囲で大丈夫です）。面談やご案内は、希望される方だけにお声がけします。<strong>先着5名が埋まり次第、受付を終了します。</strong></td></tr>
-      </table>
-      <p class="note">申込フォームに回答して申込完了です。レポートは申込から7日以内に、PDFを個人LINEでお渡しします。現在の保有状況は、フォームの任意欄に書いていただくか、申込後に個人LINEで伺います。</p>
     </div>
   </div>
 </section>
@@ -452,151 +241,28 @@ footer p{margin:6px 0;font-size:14px}
       <a class="btn btn-aka" href="https://docs.google.com/forms/d/e/1FAIpQLSelsRvWzdou-dYH9jLpJjOg63afzGUtxUDS4afl-DGDTYhNhA/viewform" target="_blank" rel="noopener">申込フォームはこちら</a>
       <p class="gform-note">フォームに回答して申込完了です。レポートは申込から7日以内に、PDFを個人LINEでお渡しします。</p>
     </div>
-    <div class="steps">
-      <div><b>STEP 1</b><p>「申込フォームはこちら」からフォームを開く</p></div>
-      <div><b>STEP 2</b><p>フォームに回答して送信する</p></div>
-      <div><b>STEP 3</b><p>申込から7日以内に、PDFレポートを個人LINEでお受け取り</p></div>
+    <div class="overview">
+      <table>
+        <tr><th>料金</th><td><strong>先着5名・無料モニター</strong>（埋まり次第、受付を終了します）</td></tr>
+        <tr><th>申込期限</th><td><strong>2027年1月15日（金）まで</strong></td></tr>
+        <tr><th>お渡し</th><td>申込から7日以内に、PDFを個人LINEでお送りします</td></tr>
+        <tr><th>無料モニターについて</th><td>レポートの感想を、任意でお願いする場合があります。面談やご案内は、希望される方だけにお声がけします。</td></tr>
+      </table>
     </div>
-    <details class="alt-apply">
-      <summary>フォームが使えない場合の代替申込（申込文をコピーして個人LINEへ）</summary>
-      <p style="text-align:center;color:var(--sub);font-size:14px;margin:0 auto 18px;max-width:560px">下の欄に入力すると申込文ができあがります。コピーして、私の個人LINEへ送ってください。</p>
-    <form id="applyForm" novalidate>
-      <p class="err" id="errMsg" role="alert"></p>
-      <div class="field">
-        <label class="lab" for="fName">お名前<span class="req">必須</span></label>
-        <input type="text" id="fName" autocomplete="name" placeholder="例）山田 花子">
-      </div>
-      <div class="field">
-        <label class="lab" for="fBirth">生年月日<span class="req">必須</span></label>
-        <input type="date" id="fBirth">
-        <p class="help">鑑定の元になる情報です。レポート作成のためだけに使います。</p>
-      </div>
-      <div class="field">
-        <label class="lab" for="fMail">メールアドレス<span class="opt">任意</span></label>
-        <input type="email" id="fMail" autocomplete="email" placeholder="例）example@mail.com">
-        <p class="help">レポートのお渡しは個人LINEです。メールは、LINEが届かないときの連絡用に、よければご記入ください。</p>
-      </div>
-      <div class="field">
-        <span class="lab">特に知りたいテーマ（複数選択OK）</span>
-        <div class="chips" id="themes">
-          <label><input type="checkbox" value="仕事運">仕事運</label>
-          <label><input type="checkbox" value="金運">金運</label>
-          <label><input type="checkbox" value="恋愛運">恋愛運</label>
-          <label><input type="checkbox" value="人間関係">人間関係</label>
-          <label><input type="checkbox" value="健康運">健康運</label>
-          <label><input type="checkbox" value="目的に合ったお金の手段のアドバイス">目的に合ったお金の手段のアドバイス</label>
-        </div>
-      </div>
-      <div class="field">
-        <span class="lab">お金のことで、近いのはどれですか？（続け方のアドバイス用・どれも長所です）</span>
-        <div class="chips" id="personality">
-          <label><input type="radio" name="personality" value="コツコツ型">コツコツ続けたい</label>
-          <label><input type="radio" name="personality" value="勢い・ご褒美型">目標があると燃える</label>
-          <label><input type="radio" name="personality" value="慎重・安心重視型">値動きが不安で、安心を重視したい</label>
-          <label><input type="radio" name="personality" value="おまかせ仕組み型">つい後回しにしがちで、仕組みに任せたい</label>
-          <label><input type="radio" name="personality" value="おまかせ" checked>おまかせ</label>
-        </div>
-      </div>
-      <div class="field">
-        <span class="lab">今のお金の置き場所（複数選択OK）<span class="opt">任意</span></span>
-        <div class="chips" id="holdings">
-          <label><input type="checkbox" value="NISA">NISA</label>
-          <label><input type="checkbox" value="iDeCo">iDeCo</label>
-          <label><input type="checkbox" value="変額保険">変額保険</label>
-          <label><input type="checkbox" value="預金・現金のみ">預金・現金のみ</label>
-          <label><input type="checkbox" value="まだ始めていない">まだ始めていない</label>
-          <label><input type="checkbox" value="その他">その他</label>
-        </div>
-        <p class="help">レポートの「今の置き場所の点検」に使います。ざっくりで大丈夫ですし、空欄でも問題ありません。詳しくは申込後に個人LINEで伺います。</p>
-      </div>
-      <div class="field">
-        <label class="lab" for="fHoldDetail">実際のポートフォリオ（今どこに・いくらぐらい）<span class="opt">任意</span></label>
-        <textarea id="fHoldDetail" style="min-height:92px" placeholder="例）預金100万円／NISA（米国株）月3万円・残高約80万円／変額保険 月1万円／iDeCoはまだ。金額はざっくりでOKです。"></textarea>
-        <p class="help">今の置き場所と金額・毎月の積立額が分かると、目的に合っているか、中身が偏っていないかを具体的に点検できます。書ける範囲で大丈夫です。詳しくは申込後に個人LINEで伺うこともできます。</p>
-      </div>
-      <div class="field">
-        <label class="lab" for="fGoal">お金の目的・目標<span class="opt">任意</span></label>
-        <textarea id="fGoal" style="min-height:76px" placeholder="例）子どもの教育費を10年後までに300万円。老後の備えも気になっています。"></textarea>
-        <p class="help">「何のために、いつまでに、いくら」が分かると、合った手段をご提案しやすくなります。ざっくりで大丈夫です。</p>
-      </div>
-      <div class="field">
-        <label class="lab" for="fWish">今年叶えたいこと・相談したいこと</label>
-        <textarea id="fWish" placeholder="例）転職を考えています。お金のことも含めて、今年の動き方を知りたいです。"></textarea>
-        <p class="help">レポートで重点的に読み解くテーマの参考にします。</p>
-      </div>
-      <button class="btn btn-aka" type="submit" style="width:100%">申込文を作成する</button>
-      <div class="output" id="output">
-        <label class="lab" for="outText">できあがった申込文</label>
-        <textarea id="outText" readonly></textarea>
-        <div class="copy-row">
-          <button class="btn btn-ghost" type="button" id="copyBtn">申込文をコピーする</button>
-          <span class="copied" id="copiedMsg">コピーしました</span>
-        </div>
-        <p style="color:var(--sub);font-size:14px;margin:14px 0 0">このページから自動送信・保存はされません。コピーした申込文を、私の個人LINEへ送って申込完了です。</p>
-      </div>
-    </form>
-    </details>
+    <p class="form-fallback">フォームが使えない方は、LINEで声をかけてください</p>
   </div>
 </section>
 
-<section class="vision" aria-labelledby="vision-title">
+<section class="about" aria-labelledby="about-title">
   <div class="wrap">
-    <h2 id="vision-title"><span class="en">ABOUT ME</span>私について——今年の軸</h2>
-    <p class="axis">お金がないことを理由に、<br><em>人生の選択肢を諦めなくて済む</em>ように。</p>
-    <p class="axis-sub">おみくじレポートも、そのための小さな一歩です。2027年、私はこの軸で動きます。</p>
-    <div class="vision-rows">
-      <div class="vision-row">
-        <div class="vlabel">成功の階段</div>
-        <div>
-          <h3>できること・やれることで、階段を上っていけるように</h3>
-          <p>一人ひとりが、自分のできること・やれることで成功の階段を上っていけるように。AIスクール「AiNA」で学んだAIの活用を、みんなが自分のしたいことに活かして付加価値を上げ、本業以外の収入も増やしていける——そんな仲間を増やしたいと思っています。</p>
-        </div>
-      </div>
-      <div class="vision-row">
-        <div class="vlabel">100人の村</div>
-        <div>
-          <h3>AIを手段に、紹介で事業が回る仲間づくり</h3>
-          <p>AIを手段に一緒に仕事ができる仲間を増やして、紹介で事業が回っていく「100人の村」を作りたい。得意なことで助け合い、みんなで上っていける形を目指します。</p>
-        </div>
-      </div>
-      <div class="vision-row">
-        <div class="vlabel">法人営業</div>
-        <div>
-          <h3>今年はAIの法人営業に、とことん力を入れます</h3>
-          <p>対象は、こだわりや思いを持った5〜20人規模の中小企業さん。特に、作り手の思いが込もったオーガニック・無添加の食材や日用品を本当に届けたい会社さんのお手伝いがしたいです。社長が長く海外へ行っても事業が回る形にして、いいものが世の中に広まっていく力になりたい。</p>
-        </div>
-      </div>
-    </div>
-    <p class="vision-close">そんな会社さんや、一緒に仕事できる仲間とつながれたら嬉しいです。<strong>「この人、合うかも」という紹介も大歓迎</strong>です。個人LINEで気軽に声をかけてくださいね。</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <h2><span class="en">EVENTS</span>イベント告知</h2>
-    <p class="lead">2027年1月23日（土）は、昼の勉強会と夜の新年会、どちらも子連れOKです。昼に学んで、夜はみんなでお鍋。両方参加も大歓迎です。</p>
-    <div class="events">
-      <div class="event">
-        <span class="when">昼の部｜1月23日（土）14:00〜16:00</span>
-        <h3>ママ向けMUSE勉強会</h3>
-        <p style="margin:0 0 12px;color:var(--sub);font-size:15px">AIアシスタント「Muse」の使い方を、ママ同士で楽しく学ぶ勉強会です。</p>
-        <dl>
-          <dt>場所</dt><dd>クル南森町（南森町駅から徒歩1分）</dd>
-          <dt>参加費</dt><dd>2,000円（お子さんは無料、子連れ参加OK）</dd>
-          <dt>講師</dt><dd>深水愛子先生（4児ママ／元看護師）</dd>
-          <dt>主催</dt><dd>徳山由紀（FPはるちゃん）・深水愛子（協賛：AIスクール AiNA）</dd>
-        </dl>
-        <a class="btn btn-aka" href="https://ai-na.co.jp/events/e/257dfe617476" target="_blank" rel="noopener">勉強会に申し込む</a>
-      </div>
-      <div class="event">
-        <span class="when">夜の部｜1月23日（土）19:00〜21:00（予定）</span>
-        <h3>AiNA大阪新年会2027<br>お鍋パーティー</h3>
-        <dl>
-          <dt>場所</dt><dd>心斎橋周辺（詳しい会場は申込ページでご確認ください）</dd>
-          <dt>参加費</dt><dd>大人3,000円前後（当日払い）、子ども無料</dd>
-          <dt>持ち物</dt><dd>飲み物は各自ご持参ください</dd>
-        </dl>
-        <a class="btn btn-aka" href="https://ai-na.co.jp/events/e/1645a3075c12" target="_blank" rel="noopener">新年会に申し込む</a>
+    <h2 id="about-title"><span class="en">ABOUT ME</span>私について</h2>
+    <div class="about-body">
+      <p class="axis">お金がないことを理由に、<br><em>人生の選択肢を諦めなくて済む</em>ように。</p>
+      <p>FPはるちゃん（ゆっけ）です。保険の仕事もしているFPです。ご相談の中で、必要に応じて保険をご案内することがあります。</p>
+      <p>お金や暮らしのことで気になることがあれば、個人LINEで気軽に声をかけてくださいね。</p>
+      <div class="events-lines">
+        <p>1月23日（土）14:00〜16:00 ママ向けMUSE勉強会（クル南森町・子連れOK）<a href="https://ai-na.co.jp/events/e/257dfe617476" target="_blank" rel="noopener">申し込む</a></p>
+        <p>1月23日（土）19:00〜21:00（予定）AiNA大阪新年会2027 お鍋パーティー（心斎橋周辺・子連れOK）<a href="https://ai-na.co.jp/events/e/1645a3075c12" target="_blank" rel="noopener">申し込む</a></p>
       </div>
     </div>
   </div>
@@ -609,13 +275,14 @@ footer p{margin:6px 0;font-size:14px}
 
 <script>
 var FORTUNES=[
- {name:"大吉",w:18,msg:"蒔いた種が芽を出す年。積み重ねてきたことが形になりはじめます。遠慮せず、一歩を踏み出して。",stars:[5,5,4,5,4],lucky:"ラッキーカラー：朱色／ラッキーアイテム：新しい手帳"},
- {name:"中吉",w:26,msg:"追い風が吹く年。人とのご縁が運を運んできます。気になる誘いには、まず乗ってみて。",stars:[4,4,5,5,4],lucky:"ラッキーカラー：金色／ラッキーアイテム：お守り"},
- {name:"吉",w:30,msg:"穏やかに満ちていく年。毎日の小さな整えが、年末に大きな差になります。",stars:[4,3,4,4,5],lucky:"ラッキーカラー：若草色／ラッキーアイテム：観葉植物"},
- {name:"小吉",w:16,msg:"静かに力を蓄える年。学びや準備に時間を使うほど、来年が楽しみになります。",stars:[3,4,3,4,4],lucky:"ラッキーカラー：藍色／ラッキーアイテム：本"},
- {name:"末吉",w:10,msg:"後半に運が開く年。前半は焦らず土台づくりを。秋以降、うれしい知らせが届きそうです。",stars:[3,3,4,3,4],lucky:"ラッキーカラー：桜色／ラッキーアイテム：温かいお茶"}
+ {name:"大吉",w:18,msg:"蒔いた種が芽を出す年。積み重ねてきたことが形になりはじめます。遠慮せず、一歩を踏み出して。",stars:[5,5,4,5,4],color:"朱色",item:"新しい手帳"},
+ {name:"中吉",w:26,msg:"追い風が吹く年。人とのご縁が運を運んできます。気になる誘いには、まず乗ってみて。",stars:[4,4,5,5,4],color:"金色",item:"お守り"},
+ {name:"吉",w:30,msg:"穏やかに満ちていく年。毎日の小さな整えが、年末に大きな差になります。",stars:[4,3,4,4,5],color:"若草色",item:"観葉植物"},
+ {name:"小吉",w:16,msg:"静かに力を蓄える年。学びや準備に時間を使うほど、来年が楽しみになります。",stars:[3,4,3,4,4],color:"藍色",item:"本"},
+ {name:"末吉",w:10,msg:"後半に運が開く年。前半は焦らず土台づくりを。秋以降、うれしい知らせが届きそうです。",stars:[3,3,4,3,4],color:"桜色",item:"温かいお茶"}
 ];
 var CATS=["仕事運","金運","恋愛運","人間関係","健康運"];
+var current=null;
 var drawBtn=document.getElementById("drawBtn"),box=document.getElementById("boxStage"),result=document.getElementById("result");
 drawBtn.addEventListener("click",function(){
   drawBtn.disabled=true;drawBtn.textContent="引いています…";
@@ -624,6 +291,7 @@ drawBtn.addEventListener("click",function(){
     var total=0,i;for(i=0;i<FORTUNES.length;i++)total+=FORTUNES[i].w;
     var r=Math.random()*total,f=FORTUNES[0];
     for(i=0;i<FORTUNES.length;i++){r-=FORTUNES[i].w;if(r<=0){f=FORTUNES[i];break;}}
+    current=f;
     document.getElementById("rNo").textContent="第"+(Math.floor(Math.random()*50)+1)+"番";
     document.getElementById("rFortune").textContent=f.name;
     document.getElementById("rMsg").textContent=f.msg;
@@ -631,70 +299,27 @@ drawBtn.addEventListener("click",function(){
     for(i=0;i<CATS.length;i++){var s="";for(var j=0;j<5;j++)s+=j<f.stars[i]?"★":"☆";
       html+="<div>"+CATS[i]+"<b>"+s+"</b></div>";}
     document.getElementById("rStars").innerHTML=html;
-    document.getElementById("rLucky").textContent=f.lucky;
+    document.getElementById("rLucky").textContent="ラッキーカラー："+f.color+"／ラッキーアイテム："+f.item;
+    document.getElementById("copiedMsg").classList.remove("show");
     result.classList.remove("show");void result.offsetWidth;result.classList.add("show");
     drawBtn.disabled=false;drawBtn.textContent="もう一度引く";
     result.scrollIntoView({behavior:"smooth",block:"nearest"});
   },600);
 });
-
-document.getElementById("applyForm").addEventListener("submit",function(e){
-  e.preventDefault();
-  var name=document.getElementById("fName").value.trim();
-  var birth=document.getElementById("fBirth").value;
-  var mail=document.getElementById("fMail").value.trim();
-  var err=document.getElementById("errMsg");
-  var missing=[];
-  if(!name)missing.push("お名前");
-  if(!birth)missing.push("生年月日");
-  if(missing.length){err.textContent=missing.join("・")+"を入力してください。";err.classList.add("show");return;}
-  if(mail&&mail.indexOf("@")<1){err.textContent="メールアドレスの形式を確認してください（空欄でも申し込めます）。";err.classList.add("show");return;}
-  err.classList.remove("show");
-  var p=birth.split("-");
-  var birthJp=p[0]+"年"+Number(p[1])+"月"+Number(p[2])+"日";
-  var themes=[];
-  var boxes=document.querySelectorAll("#themes input:checked");
-  for(var i=0;i<boxes.length;i++)themes.push(boxes[i].value);
-  var wish=document.getElementById("fWish").value.trim();
-  var persEl=document.querySelector("#personality input:checked");
-  var personality=persEl?persEl.value:"おまかせ";
-  var holdings=[];
-  var hBoxes=document.querySelectorAll("#holdings input:checked");
-  for(var k=0;k<hBoxes.length;k++)holdings.push(hBoxes[k].value);
-  var holdDetail=document.getElementById("fHoldDetail").value.trim();
-  var goal=document.getElementById("fGoal").value.trim();
-  var lines=[
-    "【おみくじ鑑定レポート申込】",
-    "はるちゃんへ",
-    "",
-    "お名前："+name,
-    "生年月日："+birthJp
-  ];
-  if(mail)lines.push("メールアドレス："+mail);
-  lines.push(
-    "特に知りたいテーマ："+(themes.length?themes.join("、"):"おまかせ"),
-    "性格タイプ（続け方のアドバイス用）："+personality
-  );
-  if(holdings.length)lines.push("今のお金の置き場所："+holdings.join("、"));
-  if(holdDetail)lines.push("実際のポートフォリオ（金額・毎月の積立額）："+holdDetail);
-  if(goal)lines.push("お金の目的・目標（いつまでに・いくら）："+goal);
-  if(wish)lines.push("今年叶えたいこと・相談したいこと："+wish);
-  lines.push(
-    "",
-    "2027年おみくじ鑑定レポートを申し込みます。よろしくお願いします。"
-  );
-  document.getElementById("outText").value=lines.join("\n");
-  var out=document.getElementById("output");
-  out.classList.add("show");
-  document.getElementById("copiedMsg").classList.remove("show");
-  out.scrollIntoView({behavior:"smooth",block:"nearest"});
-});
-document.getElementById("copyBtn").addEventListener("click",function(){
-  var ta=document.getElementById("outText");
+document.getElementById("copyResultBtn").addEventListener("click",function(){
+  if(!current)return;
+  var text="おみくじ、"+current.name+"でした！\nラッキーカラーは"+current.color+"、ラッキーアイテムは"+current.item+"。\n今年いちばん叶えたいこと：";
   function done(){document.getElementById("copiedMsg").classList.add("show");}
+  function fallback(){
+    var ta=document.createElement("textarea");
+    ta.value=text;ta.setAttribute("readonly","");ta.style.position="fixed";ta.style.opacity="0";
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand("copy");}catch(e){}
+    document.body.removeChild(ta);done();
+  }
   if(navigator.clipboard&&navigator.clipboard.writeText){
-    navigator.clipboard.writeText(ta.value).then(done,function(){ta.select();document.execCommand("copy");done();});
-  }else{ta.select();document.execCommand("copy");done();}
+    navigator.clipboard.writeText(text).then(done,fallback);
+  }else{fallback();}
 });
 </script>
 </body>

@@ -6,6 +6,18 @@
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="data:,">
 <title>2027年 運試し おみくじ鑑定レポート（保険のお客様限定）｜徳山由紀</title>
+<meta name="description" content="10秒で引ける新年のおみくじです">
+<meta property="og:type" content="website">
+<meta property="og:title" content="2027年の運試し、引いてみてください">
+<meta property="og:description" content="10秒で引ける新年のおみくじです">
+<meta property="og:url" content="https://ke08yuki-cmyk.github.io/omikuji-insurance/">
+<meta property="og:image" content="https://ke08yuki-cmyk.github.io/omikuji-insurance/ogp.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="2027年の運試し、引いてみてください">
+<meta name="twitter:description" content="10秒で引ける新年のおみくじです">
+<meta name="twitter:image" content="https://ke08yuki-cmyk.github.io/omikuji-insurance/ogp.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
@@ -104,6 +116,14 @@ h2 .en{display:block;font-size:12px;letter-spacing:.35em;color:var(--kin);font-f
 .result .lucky{font-size:14px;color:var(--sub);margin:0}
 .trial-note{color:var(--sub);font-size:14px;margin-top:18px}
 
+.result-actions{margin-top:24px;padding-top:22px;border-top:1px dashed var(--line);display:flex;flex-direction:column;align-items:center;gap:10px}
+.result-actions .btn-aka{min-width:min(100%,300px)}
+.copy-note{margin:0;color:var(--sub);font-size:14px;line-height:1.7}
+.result-copied{margin:0;color:var(--aka);font-weight:700;font-size:14px;display:none}
+.result-copied.show{display:block}
+.btn-apply-small{min-height:44px;padding:8px 22px;font-size:14.5px;margin-top:4px}
+.fallback-line{text-align:center;color:var(--sub);font-size:14.5px;margin:22px auto 0}
+.money-short{max-width:680px;margin:24px auto 0;text-align:center;font-family:"Shippori Mincho B1",serif;font-size:18px;color:var(--aka)}
 /* contents */
 .contents{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
 .item{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px 22px;box-shadow:var(--shadow)}
@@ -235,7 +255,7 @@ footer p{margin:6px 0;font-size:14px}
       <h1>2027年 運試し<br><span class="h1-line"><em>おみくじ鑑定</em>レポート</span></h1>
       <span class="by">徳山由紀</span><br>
       <span class="free-badge">保険のお客様限定で無料</span>
-      <p>いつもありがとうございます。新しい一年のはじまりに、あなただけのおみくじと2027年の運気の流れをまとめた鑑定レポートをお届けします。お金の目的に合った手段選びのアドバイス付きです。</p>
+      <p>いつもありがとうございます。新しい一年のはじまりに、あなただけのおみくじと2027年の運気の流れをまとめた鑑定レポートをお届けします。お金のことも、「何のために・いつまでに・いくら」を一緒に整理します。</p>
       <div class="hero-cta">
         <a class="btn btn-aka" href="#trial">まずは試し引き</a>
         <a class="btn btn-ghost" href="#apply">レポートを申し込む</a>
@@ -249,7 +269,7 @@ footer p{margin:6px 0;font-size:14px}
   <div class="wrap">
     <div class="greet">
       <p>あけましておめでとうございます。徳山由紀です。旧年中はありがとうございました。</p>
-      <p>新年のおみくじを、引いて終わりではなく、一年を通して見返せるPDFのレポートにしてみませんか。生年月日と今年叶えたいことをもとに、全体運から月ごとの運気、開運アクションまでをまとめます。あわせて、「何のために、いつまでに、いくら必要か」というお金の目的を整理し、今のポートフォリオがその目的に合っているかも点検します。</p>
+      <p>新年のおみくじを、引いて終わりではなく、一年を通して見返せるPDFのレポートにしてみませんか。生年月日と今年叶えたいことをもとに、全体運から月ごとの運気、開運アクションまでをまとめます。あわせて、お金のことも「何のために・いつまでに・いくら」を一緒に整理します。</p>
       <p>占いは「当たる・当たらない」よりも、一年をどう過ごすかを考えるきっかけにしてもらえたらうれしいです。まずは下の試し引きから、気軽にどうぞ。</p>
       <p class="sign">徳山由紀<small>ファイナンシャルプランナー</small></p>
     </div>
@@ -271,25 +291,16 @@ footer p{margin:6px 0;font-size:14px}
       <p class="msg" id="rMsg"></p>
       <div class="stars" id="rStars"></div>
       <p class="lucky" id="rLucky"></p>
+      <div class="result-actions">
+        <button class="btn btn-aka" id="copyResultBtn" type="button">結果をコピーする</button>
+        <p class="copy-note">このページが届いたLINEに、貼り付けて送ってくださいね</p>
+        <p class="result-copied" id="resultCopied" role="status">コピーしました</p>
+        <a class="btn btn-ghost btn-apply-small" href="#apply">鑑定レポートを申し込む</a>
+      </div>
     </div>
     <p class="trial-note">試し引きはお楽しみ用です。結果は本鑑定に引き継がれません。あなた専用の鑑定は、レポートでじっくりお届けします。</p>
   </div>
 </section>
-
-<section>
-  <div class="wrap">
-    <div class="axis">
-      <span class="en">MY PROMISE</span>
-      <h2>お金を理由に、<br><em>人生の選択肢</em>を諦めないために</h2>
-      <p>私が大事にしているのは、「お金を理由に、人生の選択肢を諦めなくて済むようにすること」です。</p>
-      <p>もしものとき、治療費が心配で受けたい治療を諦める。お金がないから、子どもの希望する道を選ばせてあげられない。そんなことがないよう、必要な備えを一緒に整理していきたいと思っています。</p>
-      <p>だからこそ、保険を考える前に、まずここから一緒に言葉にします。</p>
-      <div class="qs"><span>どんな人生を送りたい？</span><span>誰を大切にしたい？</span><span>何を守りたい？</span></div>
-      <p class="close">保険のことでも、お金のことでも、暮らしのことでも、<br>本当に何でも気軽に声をかけてくださいね。一緒に考えていきましょう。</p>
-    </div>
-  </div>
-</section>
-
 
 <section>
   <div class="wrap">
@@ -301,49 +312,9 @@ footer p{margin:6px 0;font-size:14px}
       <div class="item"><span class="num">其の三</span><h3>12か月の運気カレンダー</h3><p>月ごとに運気の波をチェック。動く月、休む月、整える月。予定を立てる目安にどうぞ。</p></div>
       <div class="item"><span class="num">其の四</span><h3>分野別の運勢</h3><p>仕事運・金運・恋愛運・人間関係・健康運。気になるテーマを中心に読み解きます。</p></div>
       <div class="item"><span class="num">其の五</span><h3>開運アクション</h3><p>今年のあなたに合った、無理なくできる開運のひと工夫。お金まわりの整え方もあわせて。</p></div>
-      <div class="item"><span class="num">其の六</span><h3>目的に合った、お金の手段選び</h3><p>「何のために、いつまでに、いくら」という目的・目標を整理して、あなたに合った手段をご提案します。今の実際のポートフォリオが目的に合っているか、中身の重なりや偏りも点検します。</p></div>
+      <div class="item"><span class="num">其の六</span><h3>お金の目的の整理</h3><p>「何のために・いつまでに・いくら」を一緒に整理します。</p></div>
     </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <h2><span class="en">MONEY</span>目的が先、手段はあと</h2>
-    <p class="lead">お金の相談で最初に決めるのは、商品ではありません。「何のために、いつまでに、いくら必要か」という目的・目標です。そこが決まってはじめて、預金・NISA・iDeCo・保険のどれが合うかが見えてきます。性格タイプは、無理なく続けられる形を決めるために使います。</p>
-
-    <div class="base-flow">
-      <ol>
-        <li><span class="n">1</span><p><strong>何のためのお金？</strong><br>教育費、老後、万一の備え、近いうちに使うお金。まずは目的を言葉にします。</p></li>
-        <li><span class="n">2</span><p><strong>いつまでに、いくら必要？</strong><br>使う時期と金額が決まると、必要なペースと、取れる値動きの大きさが見えてきます。</p></li>
-        <li><span class="n">3</span><p><strong>今の実際のポートフォリオは、その目的に合っている？</strong><br>それぞれ何を・月いくら・今いくら置いているか、中身まで合わせて点検します。</p></li>
-        <li><span class="n">4</span><p><strong>目的に合った手段と、続けられる形をご提案</strong><br>目的と時期に合う手段と全体の配分の考え方を、性格に合う続け方とあわせてお伝えします。</p></li>
-      </ol>
-      <p class="tail">同じ商品でも、合うかどうかは目的次第。使う時期が近いお金と、20年先のお金と、万一の備えでは、選ぶ手段が変わります。</p>
-    </div>
-
-    <h3 class="money-sub">目的によって、合う手段が違います</h3>
-    <p class="money-sub-note">使う時期が近いのか遠いのか、増やしたいのか万一に備えたいのかで、合う手段は変わります。別々に見るのではなく、全部合わせて1つのポートフォリオとして中身を見ることも大事です。</p>
-    <div class="contents">
-      <div class="item"><span class="tag">預金・現金</span><h3>近い時期・生活防衛のお金</h3><p>数年以内に使うお金や、急な出費に備える生活防衛資金の置き場所。増やすことより、必要なときに確実に使えることが大事な目的に合います。</p></div>
-      <div class="item"><span class="tag">NISA</span><h3>中期の目標に、自由に取り出せる積立先</h3><p>必要なときに取り出せるのが強み。教育費や数年先の目標など、中期の目的にも使いやすい置き場所です。</p></div>
-      <div class="item"><span class="tag">iDeCo</span><h3>老後という遠い目的専用の積立先</h3><p>原則60歳まで引き出せない代わりに税制上のメリットがあります。老後専用で期間が長い分、長い目で運用を考えやすい置き場所です。</p></div>
-      <div class="item"><span class="tag">変額保険</span><h3>万一の備え＋積立の保険</h3><p>万一の保障を持ちながら積み立てる形。その分、保険関係の費用がかかり、早期解約では不利になる場合があります。「保障が要るから持つ」のか「積立だけが目的」なのかで意味が変わります。</p></div>
-    </div>
-    <div class="overlap">
-      <p><strong>中身の重なり・偏りチェック。</strong>たとえば3つの置き場所すべてが米国株中心だったら、置き場所は3つでも中身は1つに寄っているかもしれません。大事なのは、どこか1つではなく全体でどうなっているかです。</p>
-    </div>
-
-    <h3 class="money-sub">性格に合わせた「続け方」</h3>
-    <p class="money-sub-note">積立が続かないのは意志が弱いからではなく、続け方が性格に合っていないことが多いんです。あなたの長所が活きる続け方を一緒に考えます。</p>
-    <div class="contents">
-      <div class="item"><span class="tag">コツコツ型</span><h3>先取りで自動化</h3><p>給料日の翌日に自動で積み立て、残高を見るのは月1回程度に。見直しの時期も先に決めておくと、値動きに振り回されず続けられます。</p></div>
-      <div class="item"><span class="tag">勢い・ご褒美型</span><h3>目的別＋ご褒美ルール</h3><p>「旅行用」「推し活用」のように目的別に分けて、達成したらご褒美OKのルールに。勢いで金額を上げすぎないよう、上限も一緒に決めておくのがコツです。</p></div>
-      <div class="item"><span class="tag">慎重・安心重視型</span><h3>債券と現金で、安心の土台から</h3><p>まずは生活費数か月分の安心資金を預金で確保してから、余裕分を少しずつ。債券を含むバランス型は値動きをなだらかにしますが、債券も下がることがあり、変額保険の中では費用を引いた後のリターンが小さくなる場合もあります。安心は現金・預金の割合で作る方が続けやすいことも多いです。</p></div>
-      <div class="item"><span class="tag">おまかせ仕組み型</span><h3>考えなくていい仕組み化</h3><p>自動引き落としで「見えないお金」にして、確認は年1〜2回の見直しだけに。意志に頼らない仕組みが、気づいたら貯まっている形につながります。</p></div>
-    </div>
-
-    <p class="money-sub-note" style="margin-top:28px">レポートでは、目的の整理から今のポートフォリオの点検、合った手段と続け方のご提案までをお伝えします。具体的な商品や配分は、正式な資料を見ながら面談で一緒に決めましょう。レポートだけで決め切ることはしません。</p>
-    <p class="types-note">※ここでの説明は、一般的なお金の置き場所の考え方です。特定の金融商品の推奨や、利回りの保証・断定ではありません。投資には元本割れのリスクがあります。変額保険は保険関係の費用がかかり、早期解約では解約返戻金が払込保険料を下回る場合があります。無理のない範囲でご検討ください。</p>
+    <p class="money-short">お金の部分では、「何のために・いつまでに・いくら」を一緒に整理します。</p>
   </div>
 </section>
 
@@ -369,26 +340,9 @@ footer p{margin:6px 0;font-size:14px}
       <p>仕事運は春から上向き、金運は秋に実り。人間関係は「聞く姿勢」がご縁を運び、健康運は睡眠を整えるほど安定します。</p>
       <h4>開運アクション</h4>
       <p>春に「今年やりたいことリスト」を書き出してみましょう。やりたいことが言葉になると、運気の波にも乗りやすくなります。</p>
-      <h4>目的に合った、お金の手段選び</h4>
-      <p>はるこさんの目的は「子どもの教育費を10年後までに300万円」。今のポートフォリオを見ると、置き場所は3つでも中身は米国株中心で1つに寄っていました。10年先の教育費という目的に対しては、全体で見ると値動きが大きくなりやすい形です。性格は「コツコツ型」なので、自動積立はそのままに、残高を見るのは月1回まで、というルールを提案しました。具体的な調整は、正式な資料を見ながら面談で一緒に決めましょう。</p>
+      <h4>お金の目的の整理</h4>
+      <p>「何のために・いつまでに・いくら」を一緒に整理します。はるこさんの場合は、子どもの教育費について、時期と金額の目安を言葉にするところから始めました。</p>
       <p class="fine">※見本のため、実際のレポートとは内容・分量が異なります。</p>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <h2><span class="en">GUIDE</span>申込概要</h2>
-    <p class="lead">申込フォームに回答して申込完了です。お申し込みは2027年1月15日（金）まで、レポートは申込から7日以内にPDFでLINEへお送りします。</p>
-    <div class="overview">
-      <table>
-        <tr><th>料金</th><td><strong>無料</strong>（保険のお客様限定）</td></tr>
-        <tr><th>申込期限</th><td><strong>2027年1月15日（金）まで</strong></td></tr>
-        <tr><th>お渡し時期</th><td>申込から<strong>7日以内</strong>に、PDFをLINEでお送りします</td></tr>
-        <tr><th>形式</th><td>PDF</td></tr>
-        <tr><th>申込方法</th><td><a href="https://docs.google.com/forms/d/e/1FAIpQLSd-EC1sZLvMYoDaE-ZFlA_sO3DH3kUUv8HLUKovR9cPSba68A/viewform" target="_blank" rel="noopener" style="color:var(--aka);font-weight:700">申込フォーム（Googleフォーム）</a>に回答して送信</td></tr>
-      </table>
-      <p class="note">フォームに回答して申込完了です。レポートは申込から7日以内に、PDFをいつものLINEでお渡しします。フォームが使えない場合は、下の「申込文を作成してLINEへ送る」方法でもお申し込みいただけます。</p>
     </div>
   </div>
 </section>
@@ -396,7 +350,7 @@ footer p{margin:6px 0;font-size:14px}
 <section id="apply">
   <div class="wrap">
     <h2><span class="en">APPLY</span>お申し込み</h2>
-    <p class="lead">申込フォームに回答して申込完了です。レポートは申込から7日以内に、PDFをいつものLINEでお渡しします。</p>
+    <p class="lead">申込フォームに回答して申込完了です。お申し込みは2027年1月15日（金）まで、レポートは申込から7日以内に、PDFをいつものLINEでお渡しします。</p>
     <div class="steps">
       <div><b>STEP 1</b><p>下のボタンから申込フォームを開く</p></div>
       <div><b>STEP 2</b><p>フォームに回答して送信する</p></div>
@@ -409,86 +363,24 @@ footer p{margin:6px 0;font-size:14px}
       <a class="btn btn-aka" href="https://docs.google.com/forms/d/e/1FAIpQLSd-EC1sZLvMYoDaE-ZFlA_sO3DH3kUUv8HLUKovR9cPSba68A/viewform" target="_blank" rel="noopener">申込フォームを開く</a>
       <p class="ga-note">Googleフォームが新しいタブで開きます。</p>
     </div>
-    <details class="fallback">
-      <summary>フォームが使えない場合はこちら（申込文を作成してLINEへ送る）</summary>
-      <p class="fb-note">下の入力欄で申込文を作成し、コピーしていつものLINE（徳山由紀へ）送っていただいてもお申し込みいただけます。</p>
-    <form id="applyForm" novalidate>
-      <p class="err" id="errMsg" role="alert"></p>
-      <div class="field">
-        <label class="lab" for="fName">お名前<span class="req">必須</span></label>
-        <input type="text" id="fName" autocomplete="name" placeholder="例）山田 花子">
-      </div>
-      <div class="field">
-        <label class="lab" for="fBirth">生年月日<span class="req">必須</span></label>
-        <input type="date" id="fBirth">
-        <p class="hint">あなた専用のおみくじ鑑定に使います。</p>
-      </div>
-      <div class="field">
-        <label class="lab" for="fMail">メールアドレス<span class="opt">任意</span></label>
-        <input type="email" id="fMail" autocomplete="email" placeholder="例）example@mail.com">
-        <p class="hint">レポートはLINEでお送りします。メールは、LINEで送れない場合の予備の送付先としてのみ使います。</p>
-      </div>
-      <div class="field">
-        <span class="lab">特に知りたいテーマ（複数選択OK）</span>
-        <div class="chips" id="themes">
-          <label><input type="checkbox" value="仕事運">仕事運</label>
-          <label><input type="checkbox" value="金運">金運</label>
-          <label><input type="checkbox" value="恋愛運">恋愛運</label>
-          <label><input type="checkbox" value="人間関係">人間関係</label>
-          <label><input type="checkbox" value="健康運">健康運</label>
-          <label><input type="checkbox" value="目的に合ったお金の手段選び">目的に合ったお金の手段選び</label>
-        </div>
-      </div>
-      <div class="field">
-        <span class="lab">お金の積立、近いのはどれ？（続け方の参考に）</span>
-        <div class="chips" id="personality">
-          <label><input type="radio" name="personality" value="コツコツ型">コツコツ続けたい</label>
-          <label><input type="radio" name="personality" value="勢い・ご褒美型">目標があると燃える</label>
-          <label><input type="radio" name="personality" value="慎重・安心重視型">値動きが不安</label>
-          <label><input type="radio" name="personality" value="おまかせ仕組み型">仕組みに任せたい</label>
-          <label><input type="radio" name="personality" value="おまかせ" checked>おまかせ</label>
-        </div>
-      </div>
-      <div class="field">
-        <label class="lab" for="fWish">今年叶えたいこと・相談したいこと</label>
-        <textarea id="fWish" placeholder="例）転職を考えています。お金のことも含めて、今年の動き方を知りたいです。"></textarea>
-        <p class="hint">レポートの内容に反映します。書ける範囲で大丈夫です。</p>
-      </div>
-      <div class="field">
-        <label class="lab" for="fGoal">お金の目的・目標<span class="opt">任意</span></label>
-        <textarea id="fGoal" style="min-height:76px" placeholder="例）子どもの教育費を10年後までに300万円。老後の備えも気になっています。"></textarea>
-        <p class="hint">「何のために、いつまでに、いくら」が分かると、合った手段をご提案しやすくなります。ざっくりで大丈夫です。</p>
-      </div>
-      <div class="field">
-        <span class="lab">今のお金の置き場所（複数選択OK）<span class="opt">任意</span></span>
-        <div class="chips" id="holdings">
-          <label><input type="checkbox" value="NISA">NISA</label>
-          <label><input type="checkbox" value="iDeCo">iDeCo</label>
-          <label><input type="checkbox" value="変額保険">変額保険</label>
-          <label><input type="checkbox" value="預金・現金のみ">預金・現金のみ</label>
-          <label><input type="checkbox" value="まだ始めていない">まだ始めていない</label>
-          <label><input type="checkbox" value="その他">その他</label>
-        </div>
-      </div>
-      <div class="field">
-        <label class="lab" for="fHold">今の実際のポートフォリオ<span class="opt">任意・分かる範囲で</span></label>
-        <textarea id="fHold" placeholder="例）&#10;NISA：米国株の投資信託、月3万円、今の残高は約80万円&#10;iDeCo：全世界株、月1万円、残高約40万円&#10;変額保険：バランス型、月1.5万円&#10;預金：生活費の半年分くらい"></textarea>
-        <p class="hint">置き場所ごとに「中身（ファンド名や、米国株・全世界株・バランス型など）／月いくら／今の残高ざっくり」を書いてもらえると、中身の重なり・偏りまで点検できます。金額はざっくりでOKです。書きにくければ、申込後にLINEで残高画面のスクリーンショットを送ってもらっても大丈夫です。※口座番号やパスワードは書かないでください。空欄の場合は、申込後にLINEで伺います。</p>
-      </div>
-      <button class="btn btn-aka" type="submit" style="width:100%">申込文を作成する</button>
-      <div class="output" id="output">
-        <label class="lab" for="outText">できあがった申込文</label>
-        <textarea id="outText" readonly></textarea>
-        <div class="copy-row">
-          <button class="btn btn-ghost" type="button" id="copyBtn">申込文をコピーする</button>
-          <span class="copied" id="copiedMsg">コピーしました</span>
-        </div>
-        <p style="color:var(--sub);font-size:14px;margin:14px 0 0">このページから自動送信・保存はされません。コピーした申込文を、いつものLINEへ送って申込完了です。</p>
-      </div>
-    </form>
-    </details>
+    <p class="fallback-line">フォームが使えない方は、LINEで声をかけてください</p>
   </div>
 </section>
+
+<section>
+  <div class="wrap">
+    <div class="axis">
+      <span class="en">ABOUT ME</span><span style="display:block;font-size:13px;letter-spacing:.3em;color:var(--kin-l);margin-bottom:8px">私について</span>
+      <h2>お金を理由に、<br><em>人生の選択肢</em>を諦めないために</h2>
+      <p>私が大事にしているのは、「お金を理由に、人生の選択肢を諦めなくて済むようにすること」です。</p>
+      <p>もしものとき、治療費が心配で受けたい治療を諦める。お金がないから、子どもの希望する道を選ばせてあげられない。そんなことがないよう、必要な備えを一緒に整理していきたいと思っています。</p>
+      <p>だからこそ、保険を考える前に、まずここから一緒に言葉にします。</p>
+      <div class="qs"><span>どんな人生を送りたい？</span><span>誰を大切にしたい？</span><span>何を守りたい？</span></div>
+      <p class="close">保険のことでも、お金のことでも、暮らしのことでも、<br>本当に何でも気軽に声をかけてくださいね。一緒に考えていきましょう。</p>
+    </div>
+  </div>
+</section>
+
 
 <section style="padding-top:36px">
   <div class="wrap">
@@ -517,6 +409,7 @@ var FORTUNES=[
 ];
 var CATS=["仕事運","金運","恋愛運","人間関係","健康運"];
 var drawBtn=document.getElementById("drawBtn"),box=document.getElementById("boxStage"),result=document.getElementById("result");
+var lastFortune=null;
 drawBtn.addEventListener("click",function(){
   drawBtn.disabled=true;drawBtn.textContent="引いています…";
   box.classList.remove("shaking");void box.offsetWidth;box.classList.add("shaking");
@@ -532,64 +425,31 @@ drawBtn.addEventListener("click",function(){
       html+="<div>"+CATS[i]+"<b>"+s+"</b></div>";}
     document.getElementById("rStars").innerHTML=html;
     document.getElementById("rLucky").textContent=f.lucky;
+    lastFortune=f;
+    document.getElementById("resultCopied").classList.remove("show");
     result.classList.remove("show");void result.offsetWidth;result.classList.add("show");
     drawBtn.disabled=false;drawBtn.textContent="もう一度引く";
     result.scrollIntoView({behavior:"smooth",block:"nearest"});
   },600);
 });
 
-document.getElementById("applyForm").addEventListener("submit",function(e){
-  e.preventDefault();
-  var name=document.getElementById("fName").value.trim();
-  var birth=document.getElementById("fBirth").value;
-  var mail=document.getElementById("fMail").value.trim();
-  var err=document.getElementById("errMsg");
-  var missing=[];
-  if(!name)missing.push("お名前");
-  if(!birth)missing.push("生年月日");
-  if(mail&&mail.indexOf("@")<1)missing.push("メールアドレス（形式をご確認ください）");
-  if(missing.length){err.textContent=missing.join("・")+"を入力してください。";err.classList.add("show");return;}
-  err.classList.remove("show");
-  var p=birth.split("-");
-  var birthJp=p[0]+"年"+Number(p[1])+"月"+Number(p[2])+"日";
-  var themes=[];
-  var boxes=document.querySelectorAll("#themes input:checked");
-  for(var i=0;i<boxes.length;i++)themes.push(boxes[i].value);
-  var wish=document.getElementById("fWish").value.trim();
-  var goal=document.getElementById("fGoal").value.trim();
-  var holdings=[];
-  var hBoxes=document.querySelectorAll("#holdings input:checked");
-  for(var k=0;k<hBoxes.length;k++)holdings.push(hBoxes[k].value);
-  var hold=document.getElementById("fHold").value.trim();
-  var persEl=document.querySelector("#personality input:checked");
-  var personality=persEl?persEl.value:"おまかせ";
-  var lines=[
-    "【おみくじ鑑定レポート申込（保険のお客様限定・無料）】",
-    "徳山由紀さんへ",
-    "",
-    "お名前："+name,
-    "生年月日："+birthJp
-  ];
-  if(mail)lines.push("メールアドレス："+mail);
-  if(themes.length)lines.push("特に知りたいテーマ："+themes.join("、"));
-  lines.push("性格タイプ（積立の続け方用）："+personality);
-  if(wish)lines.push("今年叶えたいこと・相談したいこと："+wish);
-  if(goal)lines.push("お金の目的・目標："+goal);
-  if(holdings.length)lines.push("今のお金の置き場所："+holdings.join("、"));
-  if(hold)lines.push("今の実際のポートフォリオ："+hold);
-  lines.push("","2027年おみくじ鑑定レポートを申し込みます。よろしくお願いします。");
-  document.getElementById("outText").value=lines.join("\n");
-  var out=document.getElementById("output");
-  out.classList.add("show");
-  document.getElementById("copiedMsg").classList.remove("show");
-  out.scrollIntoView({behavior:"smooth",block:"nearest"});
-});
-document.getElementById("copyBtn").addEventListener("click",function(){
-  var ta=document.getElementById("outText");
-  function done(){document.getElementById("copiedMsg").classList.add("show");}
+document.getElementById("copyResultBtn").addEventListener("click",function(){
+  if(!lastFortune)return;
+  var parts=lastFortune.lucky.split("／");
+  var color=parts[0].replace("ラッキーカラー：","");
+  var item=parts.length>1?parts[1].replace("ラッキーアイテム：",""):"";
+  var text="おみくじ、"+lastFortune.name+"でした！\nラッキーカラーは"+color+"、ラッキーアイテムは"+item+"。\n今年いちばん叶えたいこと：";
+  function done(){document.getElementById("resultCopied").classList.add("show");}
+  function fallback(){
+    var ta=document.createElement("textarea");
+    ta.value=text;ta.style.position="fixed";ta.style.opacity="0";
+    document.body.appendChild(ta);ta.focus();ta.select();
+    try{document.execCommand("copy");}catch(e){}
+    document.body.removeChild(ta);done();
+  }
   if(navigator.clipboard&&navigator.clipboard.writeText){
-    navigator.clipboard.writeText(ta.value).then(done,function(){ta.select();document.execCommand("copy");done();});
-  }else{ta.select();document.execCommand("copy");done();}
+    navigator.clipboard.writeText(text).then(done,fallback);
+  }else{fallback();}
 });
 </script>
 </body>
